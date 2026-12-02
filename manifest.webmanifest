@@ -1,0 +1,18 @@
+{
+  "name": "新加坡随行 · 四天三晚",
+  "short_name": "新加坡随行",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3eee8",
+  "theme_color": "#f3eee8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
